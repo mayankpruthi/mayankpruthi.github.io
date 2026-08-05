@@ -4,7 +4,7 @@ Horizontal scaling, caching strategies, load balancing, and performance engineer
 
 ## Posts
 
-*Coming soon.*
+- [Scaling Video Delivery: How CDNs Power HTTP Live Streaming (HLS)](./cdn-http-live-streaming.md)
 
 ---
 

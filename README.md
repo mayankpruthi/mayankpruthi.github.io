@@ -58,6 +58,10 @@ I write about system design, databases, and scaling — breaking down complex to
 
 ### Recent Posts
 
+- [Automate PR Reviews with AI Using GitHub Actions](./blogs/ai/ai-pr-review-github-actions.md)
+- [Event-Driven Architecture for IoT: Real-Time Vehicle Tracking with Kafka](./blogs/architecture/event-driven-iot-kafka.md)
+- [Scaling Video Delivery: How CDNs Power HTTP Live Streaming (HLS)](./blogs/scaling/cdn-http-live-streaming.md)
+- [Change Data Capture with AWS DMS: Cross-Region Replication POC](./blogs/general/cdc-aws-dms-cross-region-replication.md)
 - [MongoDB Geo vs Redis Geo: Which One for Location Features?](./blogs/databases/geospatial-tracking.md)
 - [SQL Databases Compared: PostgreSQL vs MySQL vs SQL Server vs CockroachDB vs TimescaleDB](./blogs/databases/sql-databases-comparison.md)
 

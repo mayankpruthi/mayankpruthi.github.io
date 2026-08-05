@@ -4,7 +4,7 @@ System design patterns, microservices, event-driven systems, and distributed arc
 
 ## Posts
 
-*Coming soon.*
+- [Event-Driven Architecture for IoT: Real-Time Vehicle Tracking with Kafka](./event-driven-iot-kafka.md)
 
 ---
 

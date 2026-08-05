@@ -4,7 +4,7 @@ Machine learning in production, LLMs, AI system design, and applied intelligence
 
 ## Posts
 
-*Coming soon.*
+- [Automate PR Reviews with AI Using GitHub Actions](./ai-pr-review-github-actions.md)
 
 ---
 

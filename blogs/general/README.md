@@ -1,10 +1,10 @@
 # General
 
-Engineering culture, career growth, developer tools, and everything else.
+Engineering culture, infrastructure, tools, and practical deep dives.
 
 ## Posts
 
-*Coming soon.*
+- [Change Data Capture with AWS DMS: Cross-Region Replication POC](./cdc-aws-dms-cross-region-replication.md)
 
 ---
 
