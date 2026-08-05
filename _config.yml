@@ -1,0 +1,12 @@
+remote_theme: pages-themes/minimal@v0.2.0
+title: Mayank Pruthi
+description: Engineering Manager | Backend & Platform Engineering
+plugins:
+  - jekyll-remote-theme
+
+markdown: kramdown
+highlighter: rouge
+
+exclude:
+  - README-internal.md
+  - .gitignore
