@@ -58,6 +58,7 @@ I write about system design, databases, and scaling — breaking down complex to
 
 ### Recent Posts
 
+- [CAP Theorem: The Trade-Off Every Distributed System Must Make](./blogs/general/cap-theorem-explained.md)
 - [Automate PR Reviews with AI Using GitHub Actions](./blogs/ai/ai-pr-review-github-actions.md)
 - [Event-Driven Architecture for IoT: Real-Time Vehicle Tracking with Kafka](./blogs/architecture/event-driven-iot-kafka.md)
 - [Scaling Video Delivery: How CDNs Power HTTP Live Streaming (HLS)](./blogs/scaling/cdn-http-live-streaming.md)
