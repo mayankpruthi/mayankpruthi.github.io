@@ -58,6 +58,7 @@ I write about system design, databases, and scaling — breaking down complex to
 
 ### Recent Posts
 
+- [Disaster Recovery in the Age of Ransomware: A Practical Guide](./blogs/general/disaster-recovery-best-practices.md)
 - [CAP Theorem: The Trade-Off Every Distributed System Must Make](./blogs/general/cap-theorem-explained.md)
 - [Automate PR Reviews with AI Using GitHub Actions](./blogs/ai/ai-pr-review-github-actions.md)
 - [Event-Driven Architecture for IoT: Real-Time Vehicle Tracking with Kafka](./blogs/architecture/event-driven-iot-kafka.md)
